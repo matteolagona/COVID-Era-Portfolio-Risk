@@ -1,0 +1,17 @@
+truth,model,parameters,days,level,Z2,residuals,Kupiec
+Normal,Normal,known,250,0.975,0.052,0.036,0.0795
+Normal,Normal,known,250,0.99,0.0465,0.122,0.0995
+Normal,Normal,known,2257,0.975,0.0475,0.041,0.0555
+Normal,Normal,known,2257,0.99,0.0385,0.0345,0.0475
+"Student-t, 5 df","Student-t, 5 df",known,250,0.975,0.0455,0.0325,0.07
+"Student-t, 5 df","Student-t, 5 df",known,250,0.99,0.0575,0.103,0.09
+"Student-t, 5 df","Student-t, 5 df",known,2257,0.975,0.063,0.0405,0.062
+"Student-t, 5 df","Student-t, 5 df",known,2257,0.99,0.055,0.039,0.0445
+"Student-t, 5 df",Normal,known,250,0.975,0.145,0.2855,0.073
+"Student-t, 5 df",Normal,known,250,0.99,0.33,0.302,0.117
+"Student-t, 5 df",Normal,known,2257,0.975,0.416,0.994,0.0605
+"Student-t, 5 df",Normal,known,2257,0.99,0.8795,0.9835,0.577
+"Student-t, 5 df",Parametric (Student-t),estimated,2257,0.975,0.038,0.038,0.032
+"Student-t, 5 df",Parametric (Student-t),estimated,2257,0.99,0.052,0.05,0.026
+"Student-t, 5 df",Historical Simulation,estimated,2257,0.975,0.022,0.018,0.002
+"Student-t, 5 df",Historical Simulation,estimated,2257,0.99,0.122,0.012,0.028

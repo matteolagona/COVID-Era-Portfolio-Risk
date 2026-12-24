@@ -1,0 +1,11 @@
+"Ticker","Sector","Frequency","InSample_Obs","OutOfSample_Obs"
+"JPM","Financials","Daily",1511,501
+"GS","Financials","Daily",1511,501
+"XOM","Energy","Daily",1511,501
+"CVX","Energy","Daily",1511,501
+"AAPL","Technology","Daily",1511,501
+"MSFT","Technology","Daily",1511,501
+"PG","Consumer Staples","Daily",1511,501
+"KO","Consumer Staples","Daily",1511,501
+"JNJ","Healthcare","Daily",1511,501
+"DIS","Consumer Discretionary","Daily",1511,501

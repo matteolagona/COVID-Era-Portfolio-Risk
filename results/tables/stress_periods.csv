@@ -1,0 +1,6 @@
+,days,expected,Variance-Covariance,Variance-Covariance (EWMA),Historical Simulation,Monte Carlo (normal),Monte Carlo (Student-t)
+Volmageddon (Feb. 2018),40,0.40000000000000036,5,3,4,5,5
+COVID-19 (Mar. 2020),50,0.5000000000000004,13,4,10,13,12
+Ukraine and rate hikes (2022),251,2.5100000000000025,8,4,5,8,6
+Tariffs (Apr. 2025),42,0.4200000000000004,3,2,3,3,3
+All other days,1874,18.740000000000016,27,41,16,28,23

@@ -1,0 +1,73 @@
+data:
+  snapshot: data/prices.csv
+  start: "2016-01-01"
+  end: "2026-12-22"
+
+portfolio:
+  investment_per_stock: 1000
+  sectors:
+    JPM: Financials
+    GS: Financials
+    XOM: Energy
+    CVX: Energy
+    AAPL: Technology
+    MSFT: Technology
+    PG: Consumer Staples
+    KO: Consumer Staples
+    JNJ: Healthcare
+    DIS: Consumer Discretionary
+
+benchmark:
+  snapshot: data/benchmark.csv
+  name: "S&P 500"
+  ticker: "^SP500TR"
+  rate_ticker: "^IRX"
+
+paper:
+  in_sample: ["2016-01-01", "2021-12-31"]
+  out_of_sample: ["2022-01-01", "2023-12-31"]
+
+risk:
+  levels: [0.95, 0.99]
+  window: 500
+  ewma_lambda: 0.94
+  n_simulations: 10000
+  dof_refit_days: 21
+  seed: 317
+
+backtest:
+  traffic_light_days: 250
+  traffic_light_level: 0.99
+  stress_periods:
+    Volmageddon (Feb. 2018): ["2018-02-01", "2018-03-29"]
+    COVID-19 (Mar. 2020): ["2020-02-20", "2020-04-30"]
+    Ukraine and rate hikes (2022): ["2022-01-03", "2022-12-30"]
+    Tariffs (Apr. 2025): ["2025-04-01", "2025-05-30"]
+
+tail_risk:
+  levels: [0.95, 0.975, 0.99]
+  dofs: [3, 5, 10]
+  wide_dof_bounds: [1.05, 100.0]
+  n_simulations: 10000
+  size: 0.05
+  loans:
+    default_probability: 0.008
+    loss: 100
+    level: 0.99
+  validation:
+    dof: 5
+    levels: [0.975, 0.99]
+    days: [250, 2257]
+    runs: 2000
+    estimated_runs: 500
+    n_simulations: 1000
+    n_bootstrap: 1000
+
+performance:
+  trading_days: 252
+  min_days: 120  # ratios are not annualised on shorter periods
+  worst_drawdowns: 5
+  confidence: 0.95
+  variants:
+    Without AAPL: [AAPL]
+    Without AAPL and MSFT: [AAPL, MSFT]
